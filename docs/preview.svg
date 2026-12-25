@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="320" viewBox="0 0 440 320" font-family="system-ui,sans-serif" font-size="14" fill="#f4f3f2">
+<rect width="440" height="320" rx="18" fill="#1c1b1a"/>
+<rect x="62" y="18" width="316" height="240" rx="18" fill="#2d2b2a" stroke="#474543"/>
+<path d="M78 61H362M78 211H362" stroke="#474543"/>
+<text x="78" y="45" fill="#bebbb7">Usage source: Codex CLI · Plus plan</text>
+<text x="78" y="88">5-hour limit</text><text x="362" y="88" text-anchor="end">85% left</text>
+<text x="78" y="108" fill="#bebbb7" font-size="12">Resets in 2h 15m</text>
+<text x="78" y="137">Weekly limit</text><text x="362" y="137" text-anchor="end">60% left</text>
+<text x="78" y="157" fill="#bebbb7" font-size="12">Resets in 4d 8h</text>
+<text x="78" y="190">Credits</text><text x="362" y="190" text-anchor="end">0 credits</text>
+<text x="78" y="240">Manage usage ↗</text><text x="343" y="242" font-size="21">↻</text>
+<g transform="translate(344 284)"><circle r="19" fill="#33312f"/><path d="M0 -5L5 0 0 5 -5 0Z" fill="#aaa7a4"/><g stroke-width="2.3" stroke-linecap="round" fill="none"><path d="M-12 -3A12.37 12.37 0 0 1 12 -3M-12 3A12.37 12.37 0 0 0 12 3" stroke="#615f5c"/><path d="M-12 -3A12.37 12.37 0 0 1 12 -3" pathLength="100" stroke-dasharray="85 100" stroke="#eee"/><path d="M-12 3A12.37 12.37 0 0 0 12 3" pathLength="100" stroke-dasharray="60 100" stroke="#eee"/></g></g>
+</svg>

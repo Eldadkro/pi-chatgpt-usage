@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "eldad.chatgpt-usage",
+	"version": "0.1.0",
+	"title": "ChatGPT Usage",
+	"description": "Shows five-hour and weekly Codex allowance remaining in the composer.",
+	"requires": ["pi.providers", "pi.transcript"]
+}
